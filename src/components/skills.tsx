@@ -48,7 +48,7 @@ function SkillCard({ icon, iconBg, title, skills, dark, checkColor }: SkillCardP
 
 const frontendSkills = ["HTML5", "CSS3", "JavaScript (ES6+)", "React", "Tailwind CSS", "TypeScript"];
 const toolsSkills = ["Git", "GitHub", "Figma", "VS Code", "Responsive Design", "Accessibility"];
-const learningSkills = ["Next.js", "Testing with Vitest", "Animation & Motion", "REST APIs"];
+// const learningSkills = ["Next.js", "Testing with Vitest", "Animation & Motion", "REST APIs"];
 
 export default function Skills() {
   return (
@@ -99,7 +99,7 @@ export default function Skills() {
               checkColor="#4F8F63"
             />
           </Reveal>
-          <Reveal delay={0.3}>
+          {/* <Reveal delay={0.3}>
             <SkillCard
               icon={<Zap className="w-6 h-6 text-[#e96512]" />}
               iconBg="#F6DCC8"
@@ -107,7 +107,7 @@ export default function Skills() {
               skills={learningSkills}
               checkColor="#e96512"
             />
-          </Reveal>
+          </Reveal> */}
         </div>
       </div>
     </section>
